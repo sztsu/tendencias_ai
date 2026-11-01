@@ -55,8 +55,12 @@ jupyter notebook
 
 ## Estrutura do repositório (visão geral)
 
-- Unidade_01/ — materiais e atividades da Unidade 1 (ex.: Atividade.readme, Atividade.md)
-- Unidade_02/ — (preparar para futuras unidades)
+- Unidade_01/ — materiais e atividades da Unidade 1 (Fundamentos de IA, Atividades e Refinamento de Prompts)
+- Unidade_02/ — materiais e atividades da Unidade 2 (Programação Colaborativa com IA e VibeCoding)
+- Projeto_HelpDesk_AI/ — **Projeto Prático Integrador: HelpDesk AI (NexusTech S.A.)**
+  - Aplicação dos paradigmas **No Code** (Google Forms/Sheets), **Low Code** (Make.com com 5 módulos e Parse JSON) e **Vibecode** (Gemini Flash com JSON Schema).
+  - Repositório dedicado com histórico de commits e documentação completa: [github.com/sztsu/helpdesk-ai](https://github.com/sztsu/helpdesk-ai)
+  - Apresentação em slides (PDF 16:9): [Projeto_HelpDesk_AI/Apresentacao_HelpDesk_AI.pdf](Projeto_HelpDesk_AI/Apresentacao_HelpDesk_AI.pdf)
 - materiais/ — (recursos adicionais, leituras, slides)
 - PlanodeAulas_* — documentos do plano de aulas (PDFs e arquivos fonte)
 
