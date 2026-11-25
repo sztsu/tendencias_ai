@@ -57,10 +57,16 @@ jupyter notebook
 
 - Unidade_01/ — materiais e atividades da Unidade 1 (Fundamentos de IA, Atividades e Refinamento de Prompts)
 - Unidade_02/ — materiais e atividades da Unidade 2 (Programação Colaborativa com IA e VibeCoding)
-- Projeto_HelpDesk_AI/ — **Projeto Prático Integrador: HelpDesk AI (NexusTech S.A.)**
-  - Aplicação dos paradigmas **No Code** (Google Forms/Sheets), **Low Code** (Make.com com 5 módulos e Parse JSON) e **Vibecode** (Gemini Flash com JSON Schema).
-  - Repositório dedicado com histórico de commits e documentação completa: [github.com/sztsu/helpdesk-ai](https://github.com/sztsu/helpdesk-ai)
-  - Apresentação em slides (PDF 16:9): [Projeto_HelpDesk_AI/Apresentacao_HelpDesk_AI.pdf](Projeto_HelpDesk_AI/Apresentacao_HelpDesk_AI.pdf)
+- Unidade_04/ — **Unidade IV: Agentes, Chatbot, Viés Algorítmico e Projeto Final**
+  - [`01_Criacao_Agentes_IA_05nov.md`](Unidade_04/01_Criacao_Agentes_IA_05nov.md) — Criação de Agentes de IA (05/11)
+  - [`02_Chatbot_Ferramentas_Especificacao_12nov.md`](Unidade_04/02_Chatbot_Ferramentas_Especificacao_12nov.md) — Chatbot, Ferramentas de Chatbot e Especificação (12/11)
+  - [`03_Vies_Algoritmico_Responsabilidade_Social_19nov.md`](Unidade_04/03_Vies_Algoritmico_Responsabilidade_Social_19nov.md) — Viés Algorítmico e Responsabilidade Social (19/11)
+  - [`04_Projeto_Final_HelpDesk_AI_26nov.md`](Unidade_04/04_Projeto_Final_HelpDesk_AI_26nov.md) — Apresentação do Projeto Final (26/11)
+- Projeto_HelpDesk_AI/ — **Projeto Final Integrador: HelpDesk AI 2.0 (NexusTech S.A.)**
+  - Evolução do prompt estático (No Code/Low Code/Vibecode) para **Chatbot + Agente Autônomo de 4 Camadas**, Memória 3D, Privacy by Design, 24 testes automatizados e Licença Social.
+  - Aplicação web ao vivo (`index.html` no GitHub Pages): [https://sztsu.github.io/helpdesk-ai/](https://sztsu.github.io/helpdesk-ai/)
+  - Repositório dedicado com documentação padrão TCC (7 módulos): [github.com/sztsu/helpdesk-ai](https://github.com/sztsu/helpdesk-ai)
+  - Apresentação final v2.0 (PDF 16:9): [Projeto_HelpDesk_AI/Apresentacao_HelpDesk_AI.pdf](Projeto_HelpDesk_AI/Apresentacao_HelpDesk_AI.pdf)
 - materiais/ — (recursos adicionais, leituras, slides)
 - PlanodeAulas_* — documentos do plano de aulas (PDFs e arquivos fonte)
 
